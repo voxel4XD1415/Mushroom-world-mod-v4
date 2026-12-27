@@ -1,0 +1,62 @@
+{
+  "has_precipitation": true,
+  "temperature": 0.8,
+  "downfall": 0.9,
+  "effects": {
+    "sky_color": 9270527,
+    "fog_color": 12101855,
+    "water_color": 3467494,
+    "water_fog_color": 1061210,
+    "grass_color": 5612390,
+    "foliage_color": 5612390,
+    "particle": {
+      "options": {
+        "type": "minecraft:end_rod"
+      },
+      "probability": 0.001
+    }
+  },
+  "spawners": {
+    "creature": [
+      {
+        "type": "minecraft:mooshroom",
+        "weight": 8,
+        "minCount": 2,
+        "maxCount": 4
+      }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": [
+    [],
+    [
+      "mushroomworld:sky_lake"
+    ],
+    [
+      "mushroomworld:mycelium"
+    ],
+    [],
+    [
+      "mushroomworld:water_volcano"
+    ],
+    [],
+    [],
+    [],
+    [
+      "mushroomworld:waterfall"
+    ],
+    [
+      "mushroomworld:giant_mushroom",
+      "minecraft:mushroom_island_vegetation",
+      "minecraft:brown_mushroom_normal",
+      "minecraft:red_mushroom_normal",
+      "mushroomworld:lantern",
+      "mushroomworld:bouncy_pad",
+      "mushroomworld:spore_fountain"
+    ],
+    [
+      "mushroomworld:bridge"
+    ]
+  ]
+}
